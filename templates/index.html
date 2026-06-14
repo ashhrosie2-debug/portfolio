@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayesha Khalid — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>ROSIE<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-tag">
+      <span class="rank-badge">DEV</span>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="hero-left">
+      <p class="hero-eyebrow">// PYTHON DEVELOPER</p>
+      <h1 class="hero-name">
+        AYESHA<br>
+        <span class="hero-name-accent">KHALID</span>
+      </h1>
+      <p class="hero-aka">A.K.A &nbsp;<span class="aka-name">ROSIE</span></p>
+      <p class="hero-desc">
+        I build responsive websites and web applications using modern technologies.
+        Clean code, sharp design, real-world solutions.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">VIEW PROJECTS</a>
+        <a href="#contact" class="btn-outline">CONTACT ME</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-glow"></div>
+      <img src="{{ url_for('static', filename='images/hero.jpg') }}" alt="Rosie" class="hero-img">
+    </div>
+
+    <div class="scroll-hint">SCROLL TO EXPLORE ↓</div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about section" id="about">
+    <div class="section-label">• ABOUT</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="section-title">Hi, I'm <span class="accent">Ayesha Khalid</span></h2>
+        <p class="about-role">Web Developer &amp; Python Enthusiast</p>
+        <p class="about-text">
+          I'm a passionate developer with experience building websites and web applications.
+          I have worked on e-commerce websites, responsive user interfaces, and Flask-powered
+          projects. I continuously improve my skills by creating personal projects and learning
+          new technologies.
+        </p>
+        <p class="about-text">
+          I specialize in delivering clean, optimized backend code and custom bot features,
+          and I'm actively looking to contribute to freelance projects.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Projects Built</span></div>
+          <div class="stat"><span class="stat-num">1+</span><span class="stat-label">Years Experience</span></div>
+          <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Lines of Code</span></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="about-card">
+          <div class="about-card-tag">SPECIALIZATION</div>
+          <ul class="spec-list">
+            <li><span class="spec-dot"></span> Backend Development</li>
+            <li><span class="spec-dot"></span> Flask Web Apps</li>
+            <li><span class="spec-dot"></span> Custom Bot Features</li>
+            <li><span class="spec-dot"></span> Automation & Data Logic</li>
+            <li><span class="spec-dot"></span> E-commerce Platforms</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="skills section" id="skills">
+    <div class="section-label">• SKILLS</div>
+    <h2 class="section-title">Tech <span class="accent">Arsenal</span></h2>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <div class="skill-group-title">BACKEND</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-icon">🐍</span>Python</div>
+          <div class="skill-item"><span class="skill-icon">🌶</span>Flask</div>
+          <div class="skill-item"><span class="skill-icon">🤖</span>Discord.py</div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">FRONTEND</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-icon">🌐</span>HTML5</div>
+          <div class="skill-item"><span class="skill-icon">🎨</span>CSS3</div>
+          <div class="skill-item"><span class="skill-icon">⚡</span>JavaScript</div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">DATABASE</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-icon">🗄</span>SQLite</div>
+          <div class="skill-item"><span class="skill-icon">🐬</span>MySQL</div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">TOOLS</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-icon">🔧</span>VS Code</div>
+          <div class="skill-item"><span class="skill-icon">🐙</span>GitHub</div>
+          <div class="skill-item"><span class="skill-icon">🖥</span>CLI / Terminal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="projects section" id="projects">
+    <div class="section-label">• PROJECTS</div>
+    <h2 class="section-title">Past <span class="accent">Work</span></h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-img-wrap">
+          <div class="project-placeholder chronos">
+            <span>CHRONOS</span>
+          </div>
+          <div class="project-overlay">
+            <span class="project-view">VIEW PROJECT</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tag">E-COMMERCE</div>
+          <h3 class="project-name">Chronos — Luxury Watch Store</h3>
+          <p class="project-desc">A premium luxury watch e-commerce platform with dark/gold aesthetic, product listings, and a sleek shopping experience.</p>
+          <div class="project-stack">
+            <span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img-wrap">
+          <div class="project-placeholder shadowstore">
+            <span>SHADOWSTORE</span>
+          </div>
+          <div class="project-overlay">
+            <span class="project-view">VIEW PROJECT</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tag">MARKETPLACE</div>
+          <h3 class="project-name">ShadowStore — S-Rank Marketplace</h3>
+          <p class="project-desc">A dark-themed marketplace for hunters. Features product listings, cart, wishlist, and user authentication built with Flask.</p>
+          <div class="project-stack">
+            <span>Python</span><span>Flask</span><span>SQLite</span><span>JS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img-wrap">
+          <div class="project-placeholder aizen">
+            <span>AIZEN</span>
+          </div>
+          <div class="project-overlay">
+            <span class="project-view">VIEW PROJECT</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tag">ANIME STORE</div>
+          <h3 class="project-name">Aizen — Anime Store</h3>
+          <p class="project-desc">An anime-themed e-commerce store with a fantasy UI, product pages, admin panel, cart, and wishlist features.</p>
+          <div class="project-stack">
+            <span>Python</span><span>Flask</span><span>SQLite</span><span>CSS</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="projects-note">// Screenshots coming soon — projects currently in local dev</p>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact section" id="contact">
+    <div class="contact-bg-text">CONTACT</div>
+    <div class="contact-inner">
+      <div class="contact-left">
+        <div class="section-label">• CONTACT</div>
+        <h2 class="section-title">Get in <span class="accent">Touch</span></h2>
+        <p class="contact-sub">Have a project or want to work together? Drop me a message.</p>
+        <div class="contact-info-box">
+          <div class="contact-info-icon">✉</div>
+          <div>
+            <div class="contact-info-label">Email me</div>
+            <div class="contact-info-value">donkrosie@gmail.com</div>
+          </div>
+          <a href="mailto:donkrosie@gmail.com" class="contact-arrow">↗</a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <div class="contact-form-wrap">
+          <input type="text" id="c-name" placeholder="Name" class="c-input">
+          <input type="email" id="c-email" placeholder="Email" class="c-input">
+          <textarea id="c-msg" placeholder="Message" class="c-input c-textarea"></textarea>
+          <button class="btn-submit" id="submitBtn" onclick="sendMessage()">SEND MESSAGE</button>
+          <p class="form-status" id="formStatus"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">&lt;ROSIE/&gt;</span>
+      <span class="footer-copy">© 2026 Ayesha Khalid · All rights reserved</span>
+      <span class="footer-email">donkrosie@gmail.com</span>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
